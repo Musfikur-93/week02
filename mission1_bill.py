@@ -1,8 +1,8 @@
-name = input("গ্রাহকের নাম লিখুন: ")
-units = int(input("মোট ব্যবহৃত ইউনিট লিখুন: "))
+name = input("Enter the Customer Name: ")
+units = int(input("Enter the total Unit: "))
 
 if units < 0:
-    print("ইউনিট মাইনাস হতে পারে না")
+    print("Unit Can not Minus")
 else:
     slab1 = 0
     slab2 = 0
@@ -31,34 +31,34 @@ else:
     total_bill = sub_total + vat
 
     print("\n" + "=" * 42)
-    print("            বিদ্যুৎ বিলের রসিদ")
+    print("            Receipt of Electricity")
     print("=" * 42)
-    print(f"গ্রাহকের নাম : {name}")
-    print(f"মোট ইউনিট    : {units} ইউনিট")
+    print(f"Customer Name : {name}")
+    print(f"Total Unit    : {units} Unit")
     print("-" * 42)
-    print("ধাপ অনুযায়ী বিদ্যুৎ খরচের হিসাব:")
+    print("Slap wise electricity:")
 
     if units == 0:
-        print("০ ইউনিট: 0 × 5 = ৳0.00")
+        print("0 Unit: 0 × 5 = ৳0.00")
     elif units <= 75:
-        print(f"১–{units} ইউনিট: {units} × 5 = ৳{slab1:.2f}")
+        print(f"১–{units} Unit: {units} × 5 = ৳{slab1:.2f}")
     elif units <= 200:
-        print(f"১–৭৫ ইউনিট: 75 × 5 = ৳{slab1:.2f}")
-        print(f"৭৬–{units} ইউনিট: {units - 75} × 7 = ৳{slab2:.2f}")
+        print(f"১–৭৫ Unit: 75 × 5 = ৳{slab1:.2f}")
+        print(f"৭৬–{units} Unit: {units - 75} × 7 = ৳{slab2:.2f}")
     elif units <= 300:
-        print(f"১–৭৫ ইউনিট: 75 × 5 = ৳{slab1:.2f}")
-        print(f"৭৬–২০০ ইউনিট: 125 × 7 = ৳{slab2:.2f}")
-        print(f"২০১–{units} ইউনিট: {units - 200} × 8 = ৳{slab3:.2f}")
+        print(f"১–৭৫ Unit: 75 × 5 = ৳{slab1:.2f}")
+        print(f"৭৬–২০০ Unit: 125 × 7 = ৳{slab2:.2f}")
+        print(f"২০১–{units} Unit: {units - 200} × 8 = ৳{slab3:.2f}")
     else:
-        print(f"১–৭৫ ইউনিট: 75 × 5 = ৳{slab1:.2f}")
-        print(f"৭৬–২০০ ইউনিট: 125 × 7 = ৳{slab2:.2f}")
-        print(f"২০১–৩০০ ইউনিট: 100 × 8 = ৳{slab3:.2f}")
-        print(f"৩০১–{units} ইউনিট: {units - 300} × 10 = ৳{slab4:.2f}")
+        print(f"১–৭৫ Unit: 75 × 5 = ৳{slab1:.2f}")
+        print(f"৭৬–২০০ Unit: 125 × 7 = ৳{slab2:.2f}")
+        print(f"২০১–৩০০ Unit: 100 × 8 = ৳{slab3:.2f}")
+        print(f"৩০১–{units} Unit: {units - 300} × 10 = ৳{slab4:.2f}")
 
     print("-" * 42)
-    print(f"বিদ্যুৎ খরচ     : ৳{electricity_cost:.2f}")
-    print(f"ডিমান্ড চার্জ   : ৳{demand_charge:.2f}")
+    print(f"Electicity cost     : ৳{electricity_cost:.2f}")
+    print(f"Demand Charge   : ৳{demand_charge:.2f}")
     print(f"VAT (৫%)        : ৳{vat:.2f}")
     print("=" * 42)
-    print(f"সর্বমোট বিল     : ৳{total_bill:.2f}")
+    print(f"Grand total     : ৳{total_bill:.2f}")
     print("=" * 42)
